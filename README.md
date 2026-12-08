@@ -1,5 +1,7 @@
 # Python Betting App
 
+[![tests](https://github.com/eliasdphiri/Python-Betting_App/actions/workflows/tests.yml/badge.svg)](https://github.com/eliasdphiri/Python-Betting_App/actions/workflows/tests.yml)
+
 A text-based slot machine written in plain Python. No third-party packages.
 
 ## How It Works
