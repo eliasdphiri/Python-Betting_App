@@ -36,3 +36,7 @@ python -m unittest
 ```
 
 Requires Python 3.8 or newer.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
